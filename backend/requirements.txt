@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pinecone-client
+google-generativeai
+sentence-transformers
+pypdf
+pandas
+openpyxl
+python-dotenv
+requests
